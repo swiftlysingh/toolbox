@@ -1,6 +1,6 @@
 # Toolbox
 
-A collection of [Claude Code](https://claude.ai/code) skills for enhanced productivity.
+A collection of skills for enhanced productivity.
 
 ## Skills
 
