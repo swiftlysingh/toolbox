@@ -8,6 +8,7 @@ A collection of skills for enhanced productivity.
 |-------|-------------|---------|
 | [cursor](./cursor/) | Cursor CLI agent for AI-pair programming directly from the terminal | 2.0.0 |
 | [excalidraw](./excalidraw/) | Create Excalidraw flowcharts and diagrams from natural language | 1.1.0 |
+| [lnk](./lnk/) | LinkedIn CLI for posting, reading, searching, and messaging | 1.0.0 |
 | [outlook](./outlook/) | Interact with Microsoft Outlook email and calendar via octl CLI | 1.0.0 |
 
 ## Installation
@@ -60,6 +61,25 @@ Create professional flowcharts and diagrams as Excalidraw files from natural lan
 - "Create a flowchart for the login process"
 - "Draw a diagram showing the API request flow"
 - "Visualize this CI/CD pipeline"
+
+### LinkedIn (lnk)
+
+Manage your LinkedIn presence from the terminal - post, search, message, and view profiles.
+
+**Prerequisites:** [lnk](https://github.com/swiftlysingh/lnk)
+
+**Installation:**
+```bash
+brew install swiftlysingh/lnk/lnk
+# or
+curl -sL https://github.com/swiftlysingh/lnk/releases | tar -xzf lnk_*.tar.gz -C /usr/local/bin
+```
+
+**Example prompts:**
+- "What's my LinkedIn profile looking like?"
+- "Search for iOS developers at Apple"
+- "Post an update about my new project"
+- "Check my recent messages"
 
 ### Outlook
 
